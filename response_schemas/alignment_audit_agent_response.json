@@ -1,0 +1,96 @@
+{
+  "agent_name": "Alignment Audit Agent",
+  "agent_id": "699a8018d5e86513c94d3195",
+  "description": "Analyzes last 7 days of user activity entries to compute an Alignment Score (1-100), identify Golden Threads, Ghost Work, Golden Handcuffs, and Gadget usage balance",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "alignment_score": "number",
+    "score_trend": "string",
+    "golden_threads": [
+      {
+        "activity": "string",
+        "pillars": [
+          "string"
+        ],
+        "energy_avg": "number",
+        "insight": "string"
+      }
+    ],
+    "ghost_work": [
+      {
+        "activity": "string",
+        "time_percentage": "number",
+        "recommendation": "string"
+      }
+    ],
+    "golden_handcuffs": [
+      {
+        "activity": "string",
+        "utility_score": "number",
+        "energy_score": "number",
+        "warning": "string"
+      }
+    ],
+    "gadget_balance": {
+      "overused": [
+        {
+          "skill": "string",
+          "usage_percentage": "number"
+        }
+      ],
+      "neglected": [
+        {
+          "skill": "string",
+          "usage_percentage": "number"
+        }
+      ]
+    },
+    "weekly_summary": "string"
+  },
+  "example_response": {
+    "alignment_score": 0,
+    "score_trend": "Whether alignment is improving, declining, or stable",
+    "golden_threads": [
+      {
+        "activity": "sample string",
+        "pillars": [
+          "sample string"
+        ],
+        "energy_avg": 0,
+        "insight": "sample string"
+      }
+    ],
+    "ghost_work": [
+      {
+        "activity": "sample string",
+        "time_percentage": 0,
+        "recommendation": "sample string"
+      }
+    ],
+    "golden_handcuffs": [
+      {
+        "activity": "sample string",
+        "utility_score": 0,
+        "energy_score": 0,
+        "warning": "sample string"
+      }
+    ],
+    "gadget_balance": {
+      "overused": [
+        {
+          "skill": "sample string",
+          "usage_percentage": 0
+        }
+      ],
+      "neglected": [
+        {
+          "skill": "sample string",
+          "usage_percentage": 0
+        }
+      ]
+    },
+    "weekly_summary": "A concise analytical paragraph summarizing the week's alignment patterns"
+  }
+}

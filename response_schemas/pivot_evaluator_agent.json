@@ -1,0 +1,39 @@
+{
+  "agent_id": "699a801923ddf8e21b6b491c",
+  "agent_name": "Pivot Evaluator Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "project_name": {
+        "type": "string",
+        "description": "Name of the project being evaluated"
+      },
+      "passion_score": { "type": "number" },
+      "passion_analysis": { "type": "string" },
+      "profession_score": { "type": "number" },
+      "profession_analysis": { "type": "string" },
+      "vocation_score": { "type": "number" },
+      "vocation_analysis": { "type": "string" },
+      "mission_score": { "type": "number" },
+      "mission_analysis": { "type": "string" },
+      "shadow_risk_score": { "type": "number" },
+      "shadow_risk_analysis": { "type": "string" },
+      "overall_score": { "type": "number" },
+      "verdict": {
+        "type": "string",
+        "description": "Go, Proceed with Caution, or Hard No"
+      },
+      "verdict_reasoning": { "type": "string" },
+      "pivot_cost": { "type": "string" },
+      "recommendations": {
+        "type": "array",
+        "items": { "type": "string" }
+      }
+    },
+    "required": ["project_name", "passion_score", "passion_analysis", "profession_score", "profession_analysis", "vocation_score", "vocation_analysis", "mission_score", "mission_analysis", "shadow_risk_score", "shadow_risk_analysis", "overall_score", "verdict", "verdict_reasoning", "pivot_cost", "recommendations"],
+    "additionalProperties": false
+  }
+}

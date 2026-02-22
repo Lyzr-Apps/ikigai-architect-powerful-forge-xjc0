@@ -1,0 +1,48 @@
+{
+  "agent_name": "Pivot Evaluator Agent",
+  "agent_id": "699a801923ddf8e21b6b491c",
+  "description": "Evaluates a user-described potential project against their current Ikigai pillar data, scoring it on Passion, Profession, Vocation, Mission alignment and flagging Shadow risks",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "project_name": "string",
+    "passion_score": "number",
+    "passion_analysis": "string",
+    "profession_score": "number",
+    "profession_analysis": "string",
+    "vocation_score": "number",
+    "vocation_analysis": "string",
+    "mission_score": "number",
+    "mission_analysis": "string",
+    "shadow_risk_score": "number",
+    "shadow_risk_analysis": "string",
+    "overall_score": "number",
+    "verdict": "string",
+    "verdict_reasoning": "string",
+    "pivot_cost": "string",
+    "recommendations": [
+      "string"
+    ]
+  },
+  "example_response": {
+    "project_name": "Name of the project being evaluated",
+    "passion_score": 0,
+    "passion_analysis": "sample string",
+    "profession_score": 0,
+    "profession_analysis": "sample string",
+    "vocation_score": 0,
+    "vocation_analysis": "sample string",
+    "mission_score": 0,
+    "mission_analysis": "sample string",
+    "shadow_risk_score": 0,
+    "shadow_risk_analysis": "sample string",
+    "overall_score": 0,
+    "verdict": "Go, Proceed with Caution, or Hard No",
+    "verdict_reasoning": "sample string",
+    "pivot_cost": "sample string",
+    "recommendations": [
+      "sample string"
+    ]
+  }
+}

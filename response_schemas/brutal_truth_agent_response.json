@@ -1,0 +1,78 @@
+{
+  "agent_name": "Brutal Truth Agent",
+  "agent_id": "699a801919a5f38db102220e",
+  "description": "Performs a harsh self-assessment by comparing stated passions/values with actual logged activity patterns, surfacing discrepancies, avoidance behaviors, and uncomfortable truths",
+  "agent_type": "json",
+  "accessor": "result",
+  "auto_generated": true,
+  "response_schema": {
+    "stated_vs_actual": [
+      {
+        "pillar": "string",
+        "stated_importance": "string",
+        "actual_time_percentage": "number",
+        "discrepancy": "string"
+      }
+    ],
+    "avoidance_patterns": [
+      {
+        "claimed_value": "string",
+        "actual_hours": "number",
+        "expected_hours": "number",
+        "excuse_pattern": "string"
+      }
+    ],
+    "comfort_zone_activities": [
+      "string"
+    ],
+    "energy_vampires": [
+      {
+        "activity": "string",
+        "frequency": "string",
+        "energy_drain": "number",
+        "why_repeating": "string"
+      }
+    ],
+    "hard_truth": "string",
+    "weekly_challenge": {
+      "challenge": "string",
+      "purpose": "string",
+      "success_metric": "string"
+    }
+  },
+  "example_response": {
+    "stated_vs_actual": [
+      {
+        "pillar": "sample string",
+        "stated_importance": "sample string",
+        "actual_time_percentage": 0,
+        "discrepancy": "sample string"
+      }
+    ],
+    "avoidance_patterns": [
+      {
+        "claimed_value": "sample string",
+        "actual_hours": 0,
+        "expected_hours": 0,
+        "excuse_pattern": "sample string"
+      }
+    ],
+    "comfort_zone_activities": [
+      "sample string"
+    ],
+    "energy_vampires": [
+      {
+        "activity": "sample string",
+        "frequency": "sample string",
+        "energy_drain": 0,
+        "why_repeating": "sample string"
+      }
+    ],
+    "hard_truth": "One brutally honest paragraph about what the user is actually optimizing for",
+    "weekly_challenge": {
+      "challenge": "sample string",
+      "purpose": "sample string",
+      "success_metric": "sample string"
+    }
+  }
+}

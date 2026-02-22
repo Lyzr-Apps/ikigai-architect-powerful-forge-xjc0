@@ -1,0 +1,74 @@
+{
+  "agent_id": "699a801919a5f38db102220e",
+  "agent_name": "Brutal Truth Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "stated_vs_actual": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "pillar": { "type": "string" },
+            "stated_importance": { "type": "string" },
+            "actual_time_percentage": { "type": "number" },
+            "discrepancy": { "type": "string" }
+          },
+          "required": ["pillar", "stated_importance", "actual_time_percentage", "discrepancy"],
+          "additionalProperties": false
+        }
+      },
+      "avoidance_patterns": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "claimed_value": { "type": "string" },
+            "actual_hours": { "type": "number" },
+            "expected_hours": { "type": "number" },
+            "excuse_pattern": { "type": "string" }
+          },
+          "required": ["claimed_value", "actual_hours", "expected_hours", "excuse_pattern"],
+          "additionalProperties": false
+        }
+      },
+      "comfort_zone_activities": {
+        "type": "array",
+        "items": { "type": "string" }
+      },
+      "energy_vampires": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "activity": { "type": "string" },
+            "frequency": { "type": "string" },
+            "energy_drain": { "type": "number" },
+            "why_repeating": { "type": "string" }
+          },
+          "required": ["activity", "frequency", "energy_drain", "why_repeating"],
+          "additionalProperties": false
+        }
+      },
+      "hard_truth": {
+        "type": "string",
+        "description": "One brutally honest paragraph about what the user is actually optimizing for"
+      },
+      "weekly_challenge": {
+        "type": "object",
+        "properties": {
+          "challenge": { "type": "string" },
+          "purpose": { "type": "string" },
+          "success_metric": { "type": "string" }
+        },
+        "required": ["challenge", "purpose", "success_metric"],
+        "additionalProperties": false
+      }
+    },
+    "required": ["stated_vs_actual", "avoidance_patterns", "comfort_zone_activities", "energy_vampires", "hard_truth", "weekly_challenge"],
+    "additionalProperties": false
+  }
+}

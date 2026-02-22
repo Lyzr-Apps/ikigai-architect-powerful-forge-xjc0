@@ -1,0 +1,42 @@
+{
+  "nodes": [
+    {
+      "id": "input_node",
+      "type": "Input",
+      "label": "User Input",
+      "nodeCategory": "input"
+    },
+    {
+      "id": "alignment_audit_agent",
+      "type": "Agent",
+      "label": "Alignment Audit Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "pivot_evaluator_agent",
+      "type": "Agent",
+      "label": "Pivot Evaluator Agent",
+      "nodeCategory": "agent"
+    },
+    {
+      "id": "brutal_truth_agent",
+      "type": "Agent",
+      "label": "Brutal Truth Agent",
+      "nodeCategory": "agent"
+    }
+  ],
+  "edges": [
+    {
+      "source": "input_node",
+      "target": "alignment_audit_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "pivot_evaluator_agent"
+    },
+    {
+      "source": "input_node",
+      "target": "brutal_truth_agent"
+    }
+  ]
+}

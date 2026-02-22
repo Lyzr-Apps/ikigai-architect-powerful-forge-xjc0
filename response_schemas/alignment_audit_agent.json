@@ -1,0 +1,98 @@
+{
+  "agent_id": "699a8018d5e86513c94d3195",
+  "agent_name": "Alignment Audit Agent",
+  "agent_type": "json",
+  "accessor": "json",
+  "has_module_outputs": false,
+  "response_schema": {
+    "type": "object",
+    "properties": {
+      "alignment_score": {
+        "type": "number",
+        "description": "Overall alignment score from 1-100"
+      },
+      "score_trend": {
+        "type": "string",
+        "description": "Whether alignment is improving, declining, or stable"
+      },
+      "golden_threads": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "activity": { "type": "string" },
+            "pillars": { "type": "array", "items": { "type": "string" } },
+            "energy_avg": { "type": "number" },
+            "insight": { "type": "string" }
+          },
+          "required": ["activity", "pillars", "energy_avg", "insight"],
+          "additionalProperties": false
+        }
+      },
+      "ghost_work": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "activity": { "type": "string" },
+            "time_percentage": { "type": "number" },
+            "recommendation": { "type": "string" }
+          },
+          "required": ["activity", "time_percentage", "recommendation"],
+          "additionalProperties": false
+        }
+      },
+      "golden_handcuffs": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "properties": {
+            "activity": { "type": "string" },
+            "utility_score": { "type": "number" },
+            "energy_score": { "type": "number" },
+            "warning": { "type": "string" }
+          },
+          "required": ["activity", "utility_score", "energy_score", "warning"],
+          "additionalProperties": false
+        }
+      },
+      "gadget_balance": {
+        "type": "object",
+        "properties": {
+          "overused": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "skill": { "type": "string" },
+                "usage_percentage": { "type": "number" }
+              },
+              "required": ["skill", "usage_percentage"],
+              "additionalProperties": false
+            }
+          },
+          "neglected": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "properties": {
+                "skill": { "type": "string" },
+                "usage_percentage": { "type": "number" }
+              },
+              "required": ["skill", "usage_percentage"],
+              "additionalProperties": false
+            }
+          }
+        },
+        "required": ["overused", "neglected"],
+        "additionalProperties": false
+      },
+      "weekly_summary": {
+        "type": "string",
+        "description": "A concise analytical paragraph summarizing the week's alignment patterns"
+      }
+    },
+    "required": ["alignment_score", "score_trend", "golden_threads", "ghost_work", "golden_handcuffs", "gadget_balance", "weekly_summary"],
+    "additionalProperties": false
+  }
+}
